@@ -7,8 +7,8 @@ const fishLabels = {
     cawangBlack: 'Cawang Black',
     cawangWhite: 'Cawang White'
 };
-const STORAGE_KEY = 'SHehati';
-const LOGIN_KEY = 'chommellFarmLoggedIn';
+const STORAGE_KEY = 'slamet';
+const LOGIN_KEY = 'chommellFarm';
 const whatsappNumber = '6287727114562';
 
 function createEmptyDailyItems() {
