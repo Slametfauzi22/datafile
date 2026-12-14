@@ -95,7 +95,7 @@
                         <span class="dot positive"></span>
                     </div>
                     <h3 id="incomeTotal">Rp 0</h3>
-                    <small>Jumlah masuk bulan ini</small>
+                    <small>Jumlah pemasukan bulan ini</small>
                 </article>
 
                 <article class="stat-card glass-panel expense-card">
@@ -122,7 +122,7 @@
                         <span class="dot accent"></span>
                     </div>
                     <h3 id="stockTotal">0</h3>
-                    <small>Total ekor siap jual</small>
+                    <small>Total siap jual</small>
                 </article>
             </section>
 
@@ -131,7 +131,7 @@
                     <div class="panel-header">
                         <div>
                             <p class="eyebrow">Analitik Bulanan</p>
-                            <h3>Data keuangan tahun berjalan</h3>
+                            <h3>Data keuangan tiap tahun</h3>
                         </div>
                         <button class="mini-btn action-btn" id="downloadSummaryBtn" type="button">
                             Export Excel
@@ -157,7 +157,7 @@
                     <div class="panel-header compact">
                         <div>
                             <p class="eyebrow">Edit Data</p>
-                            <h3>Edit data harian dan stok</h3>
+                            <h3>Edit data harian dan stok barang yang tersedia</h3>
                         </div>
                     </div>
 
@@ -188,7 +188,7 @@
                 <div class="panel-header">
                     <div>
                         <p class="eyebrow">Stok Barang</p>
-                        <h3>Stok dan harga ikan hias</h3>
+                        <h3>Stok dan harga ikan hias partai dan ecer</h3>
                     </div>
                 </div>
                 <div class="stock-inventory-list" id="stockInventoryList"></div>
@@ -233,7 +233,7 @@
                     </div>
                 </div>
 
-                <p class="ledger-note">Rekap diperbarui otomatis dari pemasukan, pengeluaran, dan jumlah ikan terjual yang disimpan pada data harian.</p>
+                <p class="ledger-note">Rekap diperbarui otomatis setiap hari.</p>
 
                 <form class="transaction-form" id="transactionForm">
                     <h4>Tambah transaksi penjualan / biaya</h4>
@@ -313,7 +313,7 @@
                 <div class="species-grid">
                     <div id="customSpeciesGrid" class="custom-species-grid"></div>
                     <article class="fish-card glass-panel">
-                        <img src="gambar/guppy.jpg" alt="Guppy" />
+                        <img src="guppy.jpg" alt="Guppy" />
                         <div class="fish-info">
                             <div class="fish-title-row">
                                 <h4>Guppy</h4>
@@ -330,7 +330,7 @@
                     </article>
 
                     <article class="fish-card glass-panel">
-                        <img src="gambar/calico-balloon-molly-fish-round-tail-black-eyes.jpg" alt="Molly" />
+                        <img calico-balloon-molly-fish-round-tail-black-eyes.jpg" alt="Molly" />
                         <div class="fish-info">
                             <div class="fish-title-row">
                                 <h4>Molly</h4>
@@ -347,7 +347,7 @@
                     </article>
 
                     <article class="fish-card glass-panel">
-                        <img src="gambar/cupang.jpg" alt="Cupang" />
+                        <img src="cupang.jpg" alt="Cupang" />
                         <div class="fish-info">
                             <div class="fish-title-row">
                                 <h4>Cupang</h4>
@@ -363,7 +363,7 @@
                         </div>
                     </article>
                     <article class="fish-card glass-panel">
-                        <img src="gambar/cawang poteh.jpg" alt="Cawang poteh" />
+                        <img src="cawang poteh.jpg" alt="Cawang poteh" />
                         <div class="fish-info">
                             <div class="fish-title-row">
                                 <h4>Cawang White</h4>
@@ -379,7 +379,7 @@
                         </div>
                     </article>
                     <article class="fish-card glass-panel">
-                        <img src="gambar/black cawang.jpg" alt="Cawang Black" />
+                        <img src="black cawang.jpg" alt="Cawang Black" />
                         <div class="fish-info">
                             <div class="fish-title-row">
                                 <h4>Cawang Black</h4>
@@ -409,13 +409,13 @@
         </header>
         <section class="panel glass-panel customer-page-panel">
             <form class="customer-form customer-page-form" id="customerPageForm">
-                <label class="field">Nama toko
-                    <input id="customerPageName" maxlength="100" required placeholder="Contoh: Toko Ikan Sejahtera" />
+                <label class="field">Nama toko dan pemilik toko
+                    <input id="customerPageName" maxlength="100" required placeholder="Contoh: Chommell Farm Pemalang" />
                 </label>
                 <label class="field">Alamat toko
-                    <input id="customerPageAddress" maxlength="240" required placeholder="Alamat pelanggan" />
+                    <input id="customerPageAddress" maxlength="240" required placeholder="alamate ndi" />
                 </label>
-                <button class="secondary-btn" type="submit">Tambah pelanggan</button>
+                <button class="secondary-btn" type="submit">Tambah pelanggan anyar</button>
             </form>
             <div class="customer-list" id="customerPageList"></div>
         </section>
@@ -425,7 +425,7 @@
         <header class="receipt-page-header">
             <div>
                 <p class="eyebrow">Resi pengiriman</p>
-                <h1>Data pengirim dan penerima</h1>
+                <h1>Data pengirim dan penerima barang</h1>
             </div>
             <button class="ghost-btn" id="backToDashboardFromReceiptBtn" type="button">Kembali ke dashboard</button>
         </header>
@@ -460,13 +460,13 @@
                     <input id="receiptReceiverName" maxlength="100" required placeholder="Nama penerima" />
                 </label>
                 <label class="field">Nomor HP penerima
-                    <input id="receiptReceiverPhone" maxlength="30" required placeholder="Contoh: 0812..." />
+                    <input id="receiptReceiverPhone" maxlength="30" required placeholder="Contoh: 083861785839" />
                 </label>
                 <label class="field">Alamat penerima
-                    <textarea id="receiptReceiverAddress" maxlength="300" required placeholder="Alamat lengkap penerima"></textarea>
+                    <textarea id="receiptReceiverAddress" maxlength="300" required placeholder="Alamat tujuan"></textarea>
                 </label>
                 <label class="field">Alamat pengirim
-                    <textarea id="receiptSenderAddress" maxlength="300" required>Jl. Kyai Syarif Hidayatullah, Desa Kendaldoyong, Pejalaran, Kecamatan Petarukan, Kabupaten Pemalang, Jawa Tengah</textarea>
+                    <textarea id="receiptSenderAddress" maxlength="300" required>Jl.Kyai Syarif Hidayatullah,Desa Kendaldoyong Dusun Pejalaran,Kecamatan Petarukan,Kabupaten Pemalang,Jawa Tengah,Arab Saudi</textarea>
                 </label>
                 <label class="field">Nomor HP pengirim
                     <input id="receiptSenderPhone" maxlength="30" required value="087727114562" />
